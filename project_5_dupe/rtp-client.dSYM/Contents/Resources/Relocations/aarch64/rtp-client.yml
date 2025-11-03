@@ -1,0 +1,29 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     rtp-client
+relocations:
+  - { offsetInCU: 0x26, offset: 0x26, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x0, symBinAddr: 0x100002DDC, symSize: 0x34C }
+  - { offsetInCU: 0x47, offset: 0x47, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x0, symBinAddr: 0x100002DDC, symSize: 0x34C }
+  - { offsetInCU: 0x26, offset: 0x557, size: 0x8, addend: 0x0, symName: _net_connect, symObjAddr: 0x0, symBinAddr: 0x100003128, symSize: 0x118 }
+  - { offsetInCU: 0x52, offset: 0x583, size: 0x8, addend: 0x0, symName: _c_list, symObjAddr: 0x22C0, symBinAddr: 0x100008000, symSize: 0x0 }
+  - { offsetInCU: 0x26E, offset: 0x79F, size: 0x8, addend: 0x0, symName: _net_connect, symObjAddr: 0x0, symBinAddr: 0x100003128, symSize: 0x118 }
+  - { offsetInCU: 0x441, offset: 0x972, size: 0x8, addend: 0x0, symName: _net_disconnect, symObjAddr: 0x118, symBinAddr: 0x100003240, symSize: 0x4C }
+  - { offsetInCU: 0x4FB, offset: 0xA2C, size: 0x8, addend: 0x0, symName: _net_release, symObjAddr: 0x164, symBinAddr: 0x10000328C, symSize: 0x8C }
+  - { offsetInCU: 0x5A2, offset: 0xAD3, size: 0x8, addend: 0x0, symName: _net_send_packet, symObjAddr: 0x1F0, symBinAddr: 0x100003318, symSize: 0xA8 }
+  - { offsetInCU: 0x6BC, offset: 0xBED, size: 0x8, addend: 0x0, symName: _net_recv_packet, symObjAddr: 0x298, symBinAddr: 0x1000033C0, symSize: 0x100 }
+  - { offsetInCU: 0x26, offset: 0xDB2, size: 0x8, addend: 0x0, symName: _queue_init, symObjAddr: 0x0, symBinAddr: 0x1000034C0, symSize: 0xC }
+  - { offsetInCU: 0x49, offset: 0xDD5, size: 0x8, addend: 0x0, symName: _queue_init, symObjAddr: 0x0, symBinAddr: 0x1000034C0, symSize: 0xC }
+  - { offsetInCU: 0x6C, offset: 0xDF8, size: 0x8, addend: 0x0, symName: _queue_add, symObjAddr: 0xC, symBinAddr: 0x1000034CC, symSize: 0x74 }
+  - { offsetInCU: 0xAF, offset: 0xE3B, size: 0x8, addend: 0x0, symName: _queue_extract, symObjAddr: 0x80, symBinAddr: 0x100003540, symSize: 0x58 }
+  - { offsetInCU: 0xF6, offset: 0xE82, size: 0x8, addend: 0x0, symName: _queue_size, symObjAddr: 0xD8, symBinAddr: 0x100003598, symSize: 0x8 }
+  - { offsetInCU: 0x11F, offset: 0xEAB, size: 0x8, addend: 0x0, symName: _queue_release, symObjAddr: 0xE0, symBinAddr: 0x1000035A0, symSize: 0x10 }
+  - { offsetInCU: 0x26, offset: 0xF33, size: 0x8, addend: 0x0, symName: _packetize, symObjAddr: 0x0, symBinAddr: 0x1000035B0, symSize: 0xDC }
+  - { offsetInCU: 0x2B8, offset: 0x11C5, size: 0x8, addend: 0x0, symName: _packetize, symObjAddr: 0x0, symBinAddr: 0x1000035B0, symSize: 0xDC }
+  - { offsetInCU: 0x349, offset: 0x1256, size: 0x8, addend: 0x0, symName: _checksum, symObjAddr: 0xDC, symBinAddr: 0x10000368C, symSize: 0x8 }
+  - { offsetInCU: 0x3A3, offset: 0x12B0, size: 0x8, addend: 0x0, symName: _rtp_connect, symObjAddr: 0xE4, symBinAddr: 0x100003694, symSize: 0x100 }
+  - { offsetInCU: 0x6B6, offset: 0x15C3, size: 0x8, addend: 0x0, symName: _rtp_disconnect, symObjAddr: 0x1E4, symBinAddr: 0x100003794, symSize: 0x118 }
+  - { offsetInCU: 0x865, offset: 0x1772, size: 0x8, addend: 0x0, symName: _rtp_recv_message, symObjAddr: 0x2FC, symBinAddr: 0x1000038AC, symSize: 0xC0 }
+  - { offsetInCU: 0x9A2, offset: 0x18AF, size: 0x8, addend: 0x0, symName: _rtp_send_message, symObjAddr: 0x3BC, symBinAddr: 0x10000396C, symSize: 0xAC }
+  - { offsetInCU: 0xA67, offset: 0x1974, size: 0x8, addend: 0x0, symName: _rtp_recv_thread, symObjAddr: 0x468, symBinAddr: 0x100003A18, symSize: 0xB0 }
+  - { offsetInCU: 0xB30, offset: 0x1A3D, size: 0x8, addend: 0x0, symName: _rtp_send_thread, symObjAddr: 0x518, symBinAddr: 0x100003AC8, symSize: 0xB0 }
+...

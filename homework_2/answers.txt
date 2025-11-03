@@ -1,0 +1,14 @@
+CS 2200 Fall 2024
+Homework 2
+
+Name:
+GT Username: JColeman91
+GTID: 903773004
+
+Question 1
+--------------------------
+
+addi	$ra,$pc,2    ! Save return address
+jmp     target       ! Unconditionally jump to the target address
+
+This works since the return address is saved and stored so it is not manipulated. The jump instruction works to go to the next target address without changing the saved return address.
